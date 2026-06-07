@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=NetJ2_1 Pin=U3-6
+Removed Pin From Net: NetName=NetJ2_2 Pin=U3-7
+Added Pin To Net: NetName=NetJ2_2 Pin=U3-6
+Added Pin To Net: NetName=NetJ2_1 Pin=U3-7
+Added Member To Class: ClassName=Sheet1 Member=Component C2 470uF
+Added Member To Class: ClassName=Sheet1 Member=Component C6 0.01uF
+Added Room: Name=Sheet1

@@ -1,0 +1,66 @@
+Protel Design System Design Rule Check
+PCB File : D:\VPM\P003-PICO_PLUS\P003_main_v1\P003\PCB2.PcbDoc
+Date     : 2/3/2026
+Time     : 8:47:27 PM
+
+Processing Rule : Clearance Constraint (Gap=0.254mm) (All),(All)
+   Violation between Clearance Constraint: (Collision < 0.254mm) Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (55.118mm,122.809mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.254mm) Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (55.245mm,118.745mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.254mm) Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (58.42mm,118.618mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.254mm) Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (58.42mm,122.809mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.254mm) Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (61.341mm,118.618mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.254mm) Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (61.341mm,122.682mm) from Top Layer to Bottom Layer 
+Rule Violations :6
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+   Violation between Short-Circuit Constraint: Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (55.118mm,122.809mm) from Top Layer to Bottom Layer Location : [X = 55.118mm][Y = 122.809mm]
+   Violation between Short-Circuit Constraint: Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (55.245mm,118.745mm) from Top Layer to Bottom Layer Location : [X = 55.245mm][Y = 118.745mm]
+   Violation between Short-Circuit Constraint: Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (58.42mm,118.618mm) from Top Layer to Bottom Layer Location : [X = 58.42mm][Y = 118.618mm]
+   Violation between Short-Circuit Constraint: Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (58.42mm,122.809mm) from Top Layer to Bottom Layer Location : [X = 58.42mm][Y = 122.809mm]
+   Violation between Short-Circuit Constraint: Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (61.341mm,118.618mm) from Top Layer to Bottom Layer Location : [X = 61.341mm][Y = 118.618mm]
+   Violation between Short-Circuit Constraint: Between Area Fill (52.344mm,116.84mm) (64.344mm,125.474mm) on Top Layer And Via (61.341mm,122.682mm) from Top Layer to Bottom Layer Location : [X = 61.341mm][Y = 122.682mm]
+Rule Violations :6
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.4mm) (Max=1mm) (Preferred=0.6mm) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=3mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+   Violation between Net Antennae: Via (55.118mm,122.809mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (55.245mm,118.745mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (58.42mm,118.618mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (58.42mm,122.809mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (61.341mm,118.618mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (61.341mm,122.682mm) from Top Layer to Bottom Layer 
+Rule Violations :6
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 18
+Waived Violations : 0
+Time Elapsed        : 00:00:01

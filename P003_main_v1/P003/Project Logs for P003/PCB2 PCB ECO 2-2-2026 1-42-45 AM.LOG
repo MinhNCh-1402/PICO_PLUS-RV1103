@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=+12 Pin=J1-1
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Member From Class: ClassName=Sheet1 Member=J2
+Change Component Designator: OldDesignator=J2 NewDesignator=J1
+Added Component: Designator=JDC1(DC0)
+Add component (AddParameter): Name = "Value"; Value = "Jac DC"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+12 Pin=JDC1-1
+Added Pin To Net: NetName=GND Pin=JDC1-2
+Added Pin To Net: NetName=GND Pin=JDC1-3
+Change Net Name : Old Net Name=NetJ2_1 New Net Name=NetJ1_1
+Change Net Name : Old Net Name=NetJ2_2 New Net Name=NetJ1_2
+Added Member To Class: ClassName=Sheet1 Member=Component JDC1 Jac DC
+Added Room: Name=Sheet1

@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=+5 Pin=U3-4
+Added Pin To Net: NetName=+3V3 Pin=U3-4
+Added Member To Class: ClassName=Sheet1 Member=Component R4 470
+Added Member To Class: ClassName=Sheet1 Member=Component R5 470
+Added Member To Class: ClassName=Sheet1 Member=Component U2 Pico Plus M RV1103
+Added Member To Class: ClassName=Sheet1 Member=Component U3 MAX3232
+Added Room: Name=Sheet1

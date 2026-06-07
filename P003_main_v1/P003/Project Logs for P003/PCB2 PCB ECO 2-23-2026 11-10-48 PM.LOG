@@ -1,0 +1,42 @@
+Added Component: Designator=U2(Pico Plus M RV1103)
+Add component (AddParameter): Name = "DatabaseID"; Value = "15-0005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://shopee.vn/product/997003090/24891181861?gads_t_sig=VTJGc2RHVmtYMTlxTFVSVVRrdENkUm9yWVZMbGw0Q214S0d1TzNEZmUwNXQ1RzZaNm1pTmlySlplQTVOdU9XN3ViWERLRDdIZUZ0R3lxc0JDQlRqcWxtL0dvSzJhNVBvTDYzZVFQNFpaOStmWTc4RkhhUEtCUXIvUytLRlNJZXY&gad_source=1&gad_campaignid=23023423603&gbraid=0AAAAADPpQE4k-Iw1E2n15FgwjiXM-Do-V&gclid=Cj0KCQiAvtzLBhCPARIsALwhxdp5XsAAV1gffefwAvV9zLA4u4TCM3xrWOAW4nsIj8bd5TSLlB6g9hoaAmcrEALw_wcB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Pico Plus M RV1103"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GPIO1_B2 Pin=U2-1
+Added Pin To Net: NetName=GPIO1_B3 Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U2-3
+Added Pin To Net: NetName=GPIO1_C7 Pin=U2-4
+Added Pin To Net: NetName=GPIO1_C6 Pin=U2-5
+Added Pin To Net: NetName=UART4_TX Pin=U2-6
+Added Pin To Net: NetName=UART4_RX Pin=U2-7
+Added Pin To Net: NetName=GND Pin=U2-8
+Added Pin To Net: NetName=I2C3_SDA Pin=U2-9
+Added Pin To Net: NetName=I2C3_SCL Pin=U2-10
+Added Pin To Net: NetName=INT Pin=U2-11
+Added Pin To Net: NetName=GPIO1_C0 Pin=U2-12
+Added Pin To Net: NetName=GND Pin=U2-13
+Added Pin To Net: NetName=GPIO1_C1 Pin=U2-14
+Added Pin To Net: NetName=GPIO1_C2 Pin=U2-15
+Added Pin To Net: NetName=GPIO1_C3 Pin=U2-16
+Added Pin To Net: NetName=GPIO0_A4 Pin=U2-17
+Added Pin To Net: NetName=GND Pin=U2-18
+Added Pin To Net: NetName=UART3_TX Pin=U2-19
+Added Pin To Net: NetName=UART3_RX Pin=U2-20
+Added Pin To Net: NetName=UART5_TX_3V3 Pin=U2-21
+Added Pin To Net: NetName=UART5_RX_3V3 Pin=U2-22
+Added Pin To Net: NetName=GND Pin=U2-23
+Added Pin To Net: NetName=RS485_DIR Pin=U2-24
+Added Pin To Net: NetName=GPIO3_A4 Pin=U2-25
+Added Pin To Net: NetName=GPIO3_A2 Pin=U2-26
+Added Pin To Net: NetName=GPIO3_A3 Pin=U2-27
+Added Pin To Net: NetName=GND Pin=U2-28
+Added Pin To Net: NetName=GPIO3_A1 Pin=U2-29
+Added Pin To Net: NetName=GPIO4_C0 Pin=U2-31
+Added Pin To Net: NetName=GPIO4_C1 Pin=U2-32
+Added Pin To Net: NetName=GND Pin=U2-33
+Added Pin To Net: NetName=+3V3 Pin=U2-36
+Added Pin To Net: NetName=GND Pin=U2-38
+Added Pin To Net: NetName=+5 Pin=U2-40
+Added Member To Class: ClassName=Sheet1 Member=Component U2 Pico Plus M RV1103
+Added Room: Name=Sheet1

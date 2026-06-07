@@ -1,0 +1,21 @@
+Change Physical Footprint: Designator=C1 Old Footprint=CAP TH ALUM ELEC D10.00mm S5.00mm H12.50mm New Footprint=CAP TH ALUM ELEC D10.00mm S5.00mm H12.50mm
+Change Physical Footprint: Designator=C2 Old Footprint=C 0603 New Footprint=C 0603
+Change Physical Footprint: Designator=C3 Old Footprint=CAP TH ALUM ELEC D8.00mm S3.50mm H11.50mm New Footprint=CAP TH ALUM ELEC D8.00mm S3.50mm H11.50mm
+Change Physical Footprint: Designator=C4 Old Footprint=C 0603 New Footprint=C 0603
+Change Physical Footprint: Designator=C5 Old Footprint=C 0603 New Footprint=C 0603
+Change Physical Footprint: Designator=C6 Old Footprint=JP4-D1C New Footprint=JP4-D1C
+Change Physical Footprint: Designator=C7 Old Footprint=C 0603 New Footprint=C 0603
+Change Physical Footprint: Designator=D1 Old Footprint=DO214AC SMA New Footprint=DO214AC SMA
+Change Physical Footprint: Designator=J1 Old Footprint=KF128-5.08-2P New Footprint=KF128-5.08-2P
+Change Physical Footprint: Designator=J2 Old Footprint=KF128-5.08-2P New Footprint=KF128-5.08-2P
+Change Physical Footprint: Designator=LED1 Old Footprint=LED3mm New Footprint=LED3mm
+Change Physical Footprint: Designator=Q1 Old Footprint=NPN_SOT-416 New Footprint=NPN_SOT-416
+Change Physical Footprint: Designator=Q2 Old Footprint=NPN_SOT-416 New Footprint=NPN_SOT-416
+Change Physical Footprint: Designator=R1 Old Footprint=RES-SMD-0603 New Footprint=RES-SMD-0603
+Change Physical Footprint: Designator=R2 Old Footprint=RES-SMD-0603 New Footprint=RES-SMD-0603
+Change Physical Footprint: Designator=R5 Old Footprint=RES-SMD-0603 New Footprint=RES-SMD-0603
+Change Physical Footprint: Designator=U1 Old Footprint=TO263 New Footprint=TO263
+Change Physical Footprint: Designator=U2 Old Footprint=MAX3232 New Footprint=MAX3232
+Change Physical Footprint: Designator=U3 Old Footprint=RS485 New Footprint=RS485
+Change Physical Footprint: Designator=U4 Old Footprint=Pico Plus M RV1103 New Footprint=Pico Plus M RV1103
+Change Physical Footprint: Designator=U5 Old Footprint=MPU_6050 New Footprint=MPU_6050

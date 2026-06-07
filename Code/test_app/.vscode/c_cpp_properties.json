@@ -1,0 +1,35 @@
+{
+    "configurations": [
+        {
+            "name": "Luckfox Cross-Compile ARM 32-bit (WSL)",
+            "includePath": [
+                "${workspaceFolder}/**",
+                // Đường dẫn tới thư mục include của sysroot 32-bit
+                "/usr/arm-linux-gnueabihf/include/**"
+            ],
+            "defines": [
+                "_GNU_SOURCE"
+            ],
+            // Đường dẫn tới trình biên dịch 32-bit
+            "compilerPath": "/usr/bin/arm-linux-gnueabihf-gcc",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            // Chế độ IntelliSense cho ARM 32-bit
+            "intelliSenseMode": "linux-gcc-arm",
+            "compilerArgs": [
+                // Chỉ định sysroot cho trình biên dịch
+                "--sysroot=/usr/arm-linux-gnueabihf"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}",
+                    // Đường dẫn header trong sysroot 32-bit
+                    "/usr/arm-linux-gnueabihf/include"
+                ],
+                "limitSymbolsToIncludedHeaders": true,
+                "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db"
+            }
+        }
+    ],
+    "version": 4
+}

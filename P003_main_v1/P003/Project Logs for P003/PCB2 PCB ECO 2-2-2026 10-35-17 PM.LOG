@@ -1,0 +1,16 @@
+Change Component Footprint: Designator=L1 Old Footprint=IND-SMD_L5.8-W5.2 New Footprint=IND-SMD_L12.3-W12.3
+Change component parameters: Designator = "L1" ("L1"); Footprint = "IND-SMD_L5.8-W5.2"; UniqueID = "\AZUVWSCU" ("\AZUVWSCU")
+Change component parameters (AddParameter): Name = "Alt-Value"; Value = "33uH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatabaseID"; Value = "11-0006"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DC Resistance"; Value = "64.8mO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C2929502.html?s_z=n_33uH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "SHOU HAN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SMD,12.3x12.3mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Number"; Value = "CYH127-33UH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power Rating"; Value = "3A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Category"; Value = "Passives/Inductors, Coils, Chokes/Fixed Inductors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "33uH"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component J1 KF128-5.08-2P-AA
+Added Room: Name=Sheet1

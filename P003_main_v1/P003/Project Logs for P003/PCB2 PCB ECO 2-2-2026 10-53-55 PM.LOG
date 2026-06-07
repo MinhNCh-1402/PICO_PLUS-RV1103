@@ -1,0 +1,527 @@
+Change Component Designator: OldDesignator=R4 NewDesignator=R10
+Change Component Designator: OldDesignator=R5 NewDesignator=R11
+Change Component Designator: OldDesignator=U2 NewDesignator=U3
+Change Component Designator: OldDesignator=U3 NewDesignator=U4
+Change Component Designator: OldDesignator=U4 NewDesignator=U2
+Added Component: Designator=LED2(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED3(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED4(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED5(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED6(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED7(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED8(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED9(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED10(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED11(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED12(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED13(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED14(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=LED15(LED-0805-RED)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "1.6V~2.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://lcsc.com/product-detail/LED-Indication-Discrete_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.html?s_z=n_led%25200805%2520ered"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/1306-led-0805-cac-mau.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Foshan NationStar Optoelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "NCD0805R1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "25mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Optoelectronics/LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=R4(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R5(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R6(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R7(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R8(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R9(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R12(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R13(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R14(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R15(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R16(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R17(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R18(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R19(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=LED2-2
+Added Pin To Net: NetName=GND Pin=LED3-2
+Added Pin To Net: NetName=GND Pin=LED4-2
+Added Pin To Net: NetName=GND Pin=LED5-2
+Added Pin To Net: NetName=GND Pin=LED6-2
+Added Pin To Net: NetName=GND Pin=LED7-2
+Added Pin To Net: NetName=GND Pin=LED8-2
+Added Pin To Net: NetName=GND Pin=LED9-2
+Added Pin To Net: NetName=GND Pin=LED10-2
+Added Pin To Net: NetName=GND Pin=LED11-2
+Added Pin To Net: NetName=GND Pin=LED12-2
+Added Pin To Net: NetName=GND Pin=LED13-2
+Added Pin To Net: NetName=GND Pin=LED14-2
+Added Pin To Net: NetName=GND Pin=LED15-2
+Added Pin To Net: NetName=GPIO0_A4 Pin=U2-17
+Added Net: Name=GPIO0_A4
+Added Pin To Net: NetName=GPIO1_B2 Pin=R4-2
+Added Pin To Net: NetName=GPIO1_B2 Pin=U2-1
+Added Net: Name=GPIO1_B2
+Added Pin To Net: NetName=GPIO1_B3 Pin=R6-2
+Added Pin To Net: NetName=GPIO1_B3 Pin=U2-2
+Added Net: Name=GPIO1_B3
+Added Pin To Net: NetName=GPIO1_C0 Pin=R14-2
+Added Pin To Net: NetName=GPIO1_C0 Pin=U2-12
+Added Net: Name=GPIO1_C0
+Added Pin To Net: NetName=GPIO1_C1 Pin=R16-2
+Added Pin To Net: NetName=GPIO1_C1 Pin=U2-14
+Added Net: Name=GPIO1_C1
+Added Pin To Net: NetName=GPIO1_C2 Pin=R18-2
+Added Pin To Net: NetName=GPIO1_C2 Pin=U2-15
+Added Net: Name=GPIO1_C2
+Added Pin To Net: NetName=GPIO1_C3 Pin=R19-2
+Added Pin To Net: NetName=GPIO1_C3 Pin=U2-16
+Added Net: Name=GPIO1_C3
+Added Pin To Net: NetName=GPIO1_C6 Pin=R12-2
+Added Pin To Net: NetName=GPIO1_C6 Pin=U2-5
+Added Net: Name=GPIO1_C6
+Added Pin To Net: NetName=GPIO1_C7 Pin=R8-2
+Added Pin To Net: NetName=GPIO1_C7 Pin=U2-4
+Added Net: Name=GPIO1_C7
+Added Pin To Net: NetName=GPIO3_A1 Pin=R9-2
+Added Pin To Net: NetName=GPIO3_A1 Pin=U2-29
+Added Net: Name=GPIO3_A1
+Added Pin To Net: NetName=GPIO3_A2 Pin=R13-2
+Added Pin To Net: NetName=GPIO3_A2 Pin=U2-26
+Added Net: Name=GPIO3_A2
+Added Pin To Net: NetName=GPIO3_A3 Pin=R15-2
+Added Pin To Net: NetName=GPIO3_A3 Pin=U2-27
+Added Net: Name=GPIO3_A3
+Added Pin To Net: NetName=GPIO3_A4 Pin=R17-2
+Added Pin To Net: NetName=GPIO3_A4 Pin=U2-25
+Added Net: Name=GPIO3_A4
+Added Pin To Net: NetName=GPIO4_C0 Pin=R7-2
+Added Pin To Net: NetName=GPIO4_C0 Pin=U2-31
+Added Net: Name=GPIO4_C0
+Added Pin To Net: NetName=GPIO4_C1 Pin=R5-2
+Added Pin To Net: NetName=GPIO4_C1 Pin=U2-32
+Added Net: Name=GPIO4_C1
+Added Pin To Net: NetName=NetLED2_1 Pin=LED2-1
+Added Pin To Net: NetName=NetLED2_1 Pin=R4-1
+Added Net: Name=NetLED2_1
+Added Pin To Net: NetName=NetLED3_1 Pin=LED3-1
+Added Pin To Net: NetName=NetLED3_1 Pin=R5-1
+Added Net: Name=NetLED3_1
+Added Pin To Net: NetName=NetLED4_1 Pin=LED4-1
+Added Pin To Net: NetName=NetLED4_1 Pin=R6-1
+Added Net: Name=NetLED4_1
+Added Pin To Net: NetName=NetLED5_1 Pin=LED5-1
+Added Pin To Net: NetName=NetLED5_1 Pin=R7-1
+Added Net: Name=NetLED5_1
+Added Pin To Net: NetName=NetLED6_1 Pin=LED6-1
+Added Pin To Net: NetName=NetLED6_1 Pin=R8-1
+Added Net: Name=NetLED6_1
+Added Pin To Net: NetName=NetLED7_1 Pin=LED7-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R9-1
+Added Net: Name=NetLED7_1
+Added Pin To Net: NetName=NetLED8_1 Pin=LED8-1
+Added Pin To Net: NetName=NetLED8_1 Pin=R12-1
+Added Net: Name=NetLED8_1
+Added Pin To Net: NetName=NetLED9_1 Pin=LED9-1
+Added Pin To Net: NetName=NetLED9_1 Pin=R13-1
+Added Net: Name=NetLED9_1
+Added Pin To Net: NetName=NetLED10_1 Pin=LED10-1
+Added Pin To Net: NetName=NetLED10_1 Pin=R14-1
+Added Net: Name=NetLED10_1
+Added Pin To Net: NetName=NetLED11_1 Pin=LED11-1
+Added Pin To Net: NetName=NetLED11_1 Pin=R15-1
+Added Net: Name=NetLED11_1
+Added Pin To Net: NetName=NetLED12_1 Pin=LED12-1
+Added Pin To Net: NetName=NetLED12_1 Pin=R16-1
+Added Net: Name=NetLED12_1
+Added Pin To Net: NetName=NetLED13_1 Pin=LED13-1
+Added Pin To Net: NetName=NetLED13_1 Pin=R17-1
+Added Net: Name=NetLED13_1
+Added Pin To Net: NetName=NetLED14_1 Pin=LED14-1
+Added Pin To Net: NetName=NetLED14_1 Pin=R18-1
+Added Net: Name=NetLED14_1
+Added Pin To Net: NetName=NetLED15_1 Pin=LED15-1
+Added Pin To Net: NetName=NetLED15_1 Pin=R19-1
+Added Net: Name=NetLED15_1
+Added Member To Class: ClassName=Sheet1 Member=Component D1 SS34
+Added Member To Class: ClassName=Sheet1 Member=Component LED2 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED3 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED4 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED5 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED6 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED7 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED8 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED9 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED10 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED11 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED12 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED13 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED14 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component LED15 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component R6 470
+Added Member To Class: ClassName=Sheet1 Member=Component R7 470
+Added Member To Class: ClassName=Sheet1 Member=Component R8 470
+Added Member To Class: ClassName=Sheet1 Member=Component R9 470
+Added Member To Class: ClassName=Sheet1 Member=Component R10 10K
+Added Member To Class: ClassName=Sheet1 Member=Component R11 4.7K
+Added Member To Class: ClassName=Sheet1 Member=Component R12 470
+Added Member To Class: ClassName=Sheet1 Member=Component R13 470
+Added Member To Class: ClassName=Sheet1 Member=Component R14 470
+Added Member To Class: ClassName=Sheet1 Member=Component R15 470
+Added Member To Class: ClassName=Sheet1 Member=Component R16 470
+Added Member To Class: ClassName=Sheet1 Member=Component R17 470
+Added Member To Class: ClassName=Sheet1 Member=Component R18 470
+Added Member To Class: ClassName=Sheet1 Member=Component R19 470
+Added Room: Name=Sheet1

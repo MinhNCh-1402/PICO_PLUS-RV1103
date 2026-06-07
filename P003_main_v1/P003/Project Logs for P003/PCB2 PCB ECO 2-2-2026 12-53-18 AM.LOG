@@ -1,0 +1,294 @@
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=J? NewDesignator=J2
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Change Component Designator: OldDesignator=U? NewDesignator=U2
+Change Component Designator: OldDesignator=U? NewDesignator=U3
+Change Component Designator: OldDesignator=U? NewDesignator=U4
+Change Component Designator: OldDesignator=U? NewDesignator=U5
+Added Component: Designator=C1(CAP TH ALUM ELEC D10.00mm S5.00mm H12.50mm)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "03-0022"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "25V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "10mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "12.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C445123.html?s_z=n_470uF%252025v%2520nichicon"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Nichicon"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Through Hole,D10xL12.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "UHE1C471MPD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Passives/Capacitors/Aluminum Electrolytic Capacitors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470uF"; VariantName = "[No Variations]"
+Added Component: Designator=C2(C 0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "03-0011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.90mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/nextgen-components/MT03B103K500SD/18668290"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2353-tu-0603-khong-phan-cuc.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Aillen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "MT03B103K500SD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=C3(CAP TH ALUM ELEC D8.00mm S3.50mm H11.50mm)
+Add component (AddParameter): Name = "Alt-Value"; Value = "330uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "03-0021"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "16V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "11.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C445436.html?s_z=n_330uF%2520nichicon%252016v"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Nichicon"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Through Hole,D8xL11.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "UHE1C331MPD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Passives/Capacitors/Aluminum Electrolytic Capacitors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "330uF"; VariantName = "[No Variations]"
+Added Component: Designator=C4(C 0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "03-0011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.90mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/nextgen-components/MT03B103K500SD/18668290"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2353-tu-0603-khong-phan-cuc.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Aillen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "MT03B103K500SD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=C5(C 0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "03-0011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.90mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/nextgen-components/MT03B103K500SD/18668290"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2353-tu-0603-khong-phan-cuc.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Aillen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "MT03B103K500SD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=C6(JP4-D1C)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx143121.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "04"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "613004143121"; VariantName = "[No Variations]"
+Added Component: Designator=C7(C 0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "03-0011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.90mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/nextgen-components/MT03B103K500SD/18668290"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2353-tu-0603-khong-phan-cuc.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Aillen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "MT03B103K500SD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=D1(DO214AC SMA)
+Add component (AddParameter): Name = "DatabaseID"; Value = "04-0006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "40V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C8678.html?s_z=n_ss34"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "MDD(Microdiode Semiconductor)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMA(DO-214AC)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "SS34"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "3A"; VariantName = "[No Variations]"
+Added Component: Designator=LED1(LED3mm)
+Add component (AddParameter): Name = "DatabaseID"; Value = "06-0010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "2.2V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "5.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/151031VS06000/4489988"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkienviet.vn/led-sieu-sang-3mm-xanh-la-trong"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "151031VS06000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "20mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "LED Indication - Discrete"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(NPN_SOT-416)
+Add component (AddParameter): Name = "DatabaseID"; Value = "14-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "40V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C242260.html?s_z=n_mmbt3904"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "MMBT3904TT1G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "200mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Discrete Semiconductors/Bipolar (BJT)/Single Bipolar Transistors"; VariantName = "[No Variations]"
+Added Component: Designator=Q2(NPN_SOT-416)
+Add component (AddParameter): Name = "DatabaseID"; Value = "14-0003"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Rating"; Value = "40V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C242260.html?s_z=n_mmbt3904"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "MMBT3904TT1G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "200mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Discrete Semiconductors/Bipolar (BJT)/Single Bipolar Transistors"; VariantName = "[No Variations]"
+Added Component: Designator=R1(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dimension (mm)"; Value = "1.60mm x 0.80mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hight"; Value = "0.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "1.60mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.digikey.com/en/products/detail/yageo/AF0603JR-07470RL/5901179"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK VIET NAM"; Value = "https://linhkien.cxtvn.com/2277-dien-tro-0603-5-thong-so-0r-den-910r.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "AF0603JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.80mm"; VariantName = "[No Variations]"
+Added Component: Designator=R2(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "4.7K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0017"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C99782.html?s_z=n_res%25204.7k%25200603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "RC0603FR-074K7L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "100mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Passives/Resistors/Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7K"; VariantName = "[No Variations]"
+Added Component: Designator=R5(RES-SMD-0603)
+Add component (AddParameter): Name = "Alt-Value"; Value = "4.7K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatabaseID"; Value = "02-0017"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C99782.html?s_z=n_res%25204.7k%25200603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "RC0603FR-074K7L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "100mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Product Category"; Value = "Passives/Resistors/Chip Resistor - Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=+5 Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=+5 Pin=C4-2
+Added Pin To Net: NetName=+5 Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C6-4
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=GND Pin=LED1-2
+Added Pin To Net: NetName=+5 Pin=R1-2
+Added Pin To Net: NetName=GND Pin=U1-3
+Added Pin To Net: NetName=+5 Pin=U1-4
+Added Pin To Net: NetName=GND Pin=U1-5
+Added Pin To Net: NetName=GND Pin=U4-8
+Added Pin To Net: NetName=GND Pin=U4-13
+Added Pin To Net: NetName=GND Pin=U4-18
+Added Pin To Net: NetName=GND Pin=U4-23
+Added Pin To Net: NetName=GND Pin=U4-28
+Added Pin To Net: NetName=GND Pin=U4-33
+Added Pin To Net: NetName=GND Pin=U4-38
+Change Net Name : Old Net Name=NetJ?_1 New Net Name=NetJ2_1
+Change Net Name : Old Net Name=NetJ?_2 New Net Name=NetJ2_2
+Added Pin To Net: NetName=+3V3 Pin=C5-2
+Added Pin To Net: NetName=+3V3 Pin=C7-1
+Added Pin To Net: NetName=+3V3 Pin=R2-1
+Added Pin To Net: NetName=+3V3 Pin=R5-2
+Added Pin To Net: NetName=+3V3 Pin=U4-36
+Added Net: Name=+3V3
+Added Pin To Net: NetName=+12 Pin=C1-1
+Added Pin To Net: NetName=+12 Pin=C2-2
+Added Pin To Net: NetName=+12 Pin=J1-1
+Added Pin To Net: NetName=+12 Pin=U1-1
+Added Net: Name=+12
+Added Pin To Net: NetName=I2C3_SCL Pin=U4-10
+Added Pin To Net: NetName=I2C3_SCL Pin=U5-3
+Added Net: Name=I2C3_SCL
+Added Pin To Net: NetName=I2C3_SDA Pin=U4-9
+Added Pin To Net: NetName=I2C3_SDA Pin=U5-4
+Added Net: Name=I2C3_SDA
+Added Pin To Net: NetName=NetC5_1 Pin=C5-1
+Added Pin To Net: NetName=NetC5_1 Pin=Q1-B
+Added Pin To Net: NetName=NetC5_1 Pin=R2-2
+Added Net: Name=NetC5_1
+Added Pin To Net: NetName=NetC7_2 Pin=C7-2
+Added Pin To Net: NetName=NetC7_2 Pin=Q2-B
+Added Pin To Net: NetName=NetC7_2 Pin=R5-1
+Added Net: Name=NetC7_2
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=NetD1_2 Pin=U1-2
+Added Net: Name=NetD1_2
+Added Pin To Net: NetName=NetLED1_1 Pin=LED1-1
+Added Pin To Net: NetName=NetLED1_1 Pin=R1-1
+Added Net: Name=NetLED1_1
+Added Pin To Net: NetName=RS485_DIR Pin=U3-1
+Added Pin To Net: NetName=RS485_DIR Pin=U3-2
+Added Pin To Net: NetName=RS485_DIR Pin=U4-24
+Added Net: Name=RS485_DIR
+Added Pin To Net: NetName=UART3_RX Pin=U2-3
+Added Pin To Net: NetName=UART3_RX Pin=U4-20
+Added Net: Name=UART3_RX
+Added Pin To Net: NetName=UART3_TX Pin=U2-2
+Added Pin To Net: NetName=UART3_TX Pin=U4-19
+Added Net: Name=UART3_TX
+Added Pin To Net: NetName=UART4_RX Pin=C6-3
+Added Pin To Net: NetName=UART4_RX Pin=U4-7
+Added Net: Name=UART4_RX
+Added Pin To Net: NetName=UART4_TX Pin=C6-2
+Added Pin To Net: NetName=UART4_TX Pin=U4-6
+Added Net: Name=UART4_TX
+Added Pin To Net: NetName=UART5_RX_3V3 Pin=Q1-C
+Added Pin To Net: NetName=UART5_RX_3V3 Pin=U4-22
+Added Net: Name=UART5_RX_3V3
+Added Pin To Net: NetName=UART5_RX_5V Pin=Q1-E
+Added Pin To Net: NetName=UART5_RX_5V Pin=U3-3
+Added Net: Name=UART5_RX_5V
+Added Pin To Net: NetName=UART5_TX_3V3 Pin=Q2-E
+Added Pin To Net: NetName=UART5_TX_3V3 Pin=U4-21
+Added Net: Name=UART5_TX_3V3
+Added Pin To Net: NetName=UART5_TX_5V Pin=Q2-C
+Added Pin To Net: NetName=UART5_TX_5V Pin=U3-4
+Added Net: Name=UART5_TX_5V
+Added Member To Class: ClassName=Sheet1 Member=Component C1 470uF
+Added Member To Class: ClassName=Sheet1 Member=Component C2 0.01uF
+Added Member To Class: ClassName=Sheet1 Member=Component C3 330uF
+Added Member To Class: ClassName=Sheet1 Member=Component C4 0.01uF
+Added Member To Class: ClassName=Sheet1 Member=Component C5 0.01uF
+Added Member To Class: ClassName=Sheet1 Member=Component C6 JP4
+Added Member To Class: ClassName=Sheet1 Member=Component C7 0.01uF
+Added Member To Class: ClassName=Sheet1 Member=Component D1 SS34
+Added Member To Class: ClassName=Sheet1 Member=Component J1 KF128-5.08-2P-AA
+Added Member To Class: ClassName=Sheet1 Member=Component LED1 LED3
+Added Member To Class: ClassName=Sheet1 Member=Component Q1 MMBT3904TT1G
+Added Member To Class: ClassName=Sheet1 Member=Component Q2 MMBT3904TT1G
+Added Member To Class: ClassName=Sheet1 Member=Component R1 470
+Added Member To Class: ClassName=Sheet1 Member=Component R2 4.7K
+Added Member To Class: ClassName=Sheet1 Member=Component R5 4.7K
+Added Member To Class: ClassName=Sheet1 Member=Component U1 LM2596SX-5.0/NOPB
+Added Member To Class: ClassName=Sheet1 Member=Component U2 MAX3232
+Added Member To Class: ClassName=Sheet1 Member=Component U3 MAX485 RS485
+Added Member To Class: ClassName=Sheet1 Member=Component U4 Pico Plus M RV1103

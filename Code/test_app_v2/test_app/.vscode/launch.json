@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug test_app (WSL)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/mnt/d/VPM/P003-PICO_PLUS/Code/test_app_v2/test_app/test_app",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "/mnt/d/VPM/P003-PICO_PLUS/Code/test_app_v2/test_app",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}

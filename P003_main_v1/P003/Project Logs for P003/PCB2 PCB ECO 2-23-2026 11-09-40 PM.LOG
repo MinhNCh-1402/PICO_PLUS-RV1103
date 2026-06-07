@@ -1,0 +1,27 @@
+Change Component Footprint: Designator=Q1 Old Footprint=NPN_SOT-416 New Footprint=SOT23
+Change Component Footprint: Designator=Q2 Old Footprint=NPN_SOT-416 New Footprint=SOT23
+Change Component Comment : Designator=Q1 Old Comment=MMBT3904TT1G New Comment=MMBT3904LT1G
+Change Component Comment : Designator=Q2 Old Comment=MMBT3904TT1G New Comment=MMBT3904LT1G
+Change component parameters: Designator = "Q1" ("Q1"); Footprint = "NPN_SOT-416"; UniqueID = "\MOJHIFRI" ("\MOJHIFRI")
+Change component parameters (AddParameter): Name = "DatabaseID"; Value = "14-0004"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DC Rating"; Value = "40V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C81464.html?s_z=n_MMBT3904"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "onsemi"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Number"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power Rating"; Value = "200mA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Category"; Value = "Discrete Semiconductors/Bipolar (BJT)/Single Bipolar Transistors"; VariantName = "[No Variations]"
+Change component parameters: Designator = "Q2" ("Q2"); Footprint = "NPN_SOT-416"; UniqueID = "\GYQBISKF" ("\GYQBISKF")
+Change component parameters (AddParameter): Name = "DatabaseID"; Value = "14-0004"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DC Rating"; Value = "40V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LIBRARTY MADE BY"; Value = "MinhNCh"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LINK ORIGINAL"; Value = "https://www.lcsc.com/product-detail/C81464.html?s_z=n_MMBT3904"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "onsemi"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Number"; Value = "MMBT3904LT1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power Rating"; Value = "200mA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Product Category"; Value = "Discrete Semiconductors/Bipolar (BJT)/Single Bipolar Transistors"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component LED15 LED SMD RED
+Added Member To Class: ClassName=Sheet1 Member=Component R19 470
+Added Room: Name=Sheet1

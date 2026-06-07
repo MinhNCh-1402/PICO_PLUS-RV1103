@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=+5 Pin=C6-1
+Removed Pin From Net: NetName=UART4_TX Pin=C6-2
+Removed Pin From Net: NetName=UART4_RX Pin=C6-3
+Removed Pin From Net: NetName=GND Pin=C6-4
+Removed Member From Class: ClassName=Sheet1 Member=C7
+Change Component Designator: OldDesignator=C1 NewDesignator=C2
+Change Component Designator: OldDesignator=C2 NewDesignator=C1
+Change Component Designator: OldDesignator=C7 NewDesignator=C6
+Added Component: Designator=P1(HDR1X4)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=P1-1
+Added Pin To Net: NetName=UART4_TX Pin=P1-2
+Added Pin To Net: NetName=UART4_RX Pin=P1-3
+Added Pin To Net: NetName=GND Pin=P1-4
+Change Net Name : Old Net Name=NetC7_2 New Net Name=NetC6_2
+Added Member To Class: ClassName=Sheet1 Member=Component P1 Header 4
+Added Room: Name=Sheet1

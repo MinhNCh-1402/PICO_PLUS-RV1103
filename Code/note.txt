@@ -1,0 +1,9 @@
+arm-linux-gnueabihf-gcc *.c -lpthread -lm -static -O2 -o test_app && \
+adb push test_app /tmp/ && \
+adb shell "chmod +x /tmp/test_app && /tmp/test_app"
+
+arm-linux-gnueabihf-gcc *.c -lpthread -lm -static -O2 -o main && \
+adb push main /tmp/ && \
+adb shell "chmod +x /tmp/main && /tmp/main"
+
+git pull origin main
